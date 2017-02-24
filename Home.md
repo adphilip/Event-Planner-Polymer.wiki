@@ -2,9 +2,11 @@ Welcome to the Event-Planner-Polymer wiki!
 
 Todo:
 - change fonts, colors, icons;
-- firebase deploy on another location;
 - login with google;
 - check sorting of events;
 - add a calendar;
-- use calendar;
-- select a date from calendar;
+- use calendar to see the events from one day;
+- carousel with info about event;
+- notifications for others;
+- subscribe to events;
+- firebase deploy on another location;
