@@ -1,7 +1,7 @@
 Welcome to the Event-Planner-Polymer wiki!
 
 Todo:
-- <subscript> change fonts, colors, icons; </subscript>
+- change fonts, colors, icons; 
 - login with google;
 - integrate FB;
 - check sorting of events;
